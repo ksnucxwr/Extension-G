@@ -1,0 +1,19 @@
+name = "api"
+main = "./src/index.js"
+type = "module"
+compatibility_date = "2025-07-11"
+compatibility_flags = ["nodejs_compat"]
+
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# wrangler.toml (wrangler v3.88.0^)
+[observability.logs]
+enabled = true
+
+
+
+
+
